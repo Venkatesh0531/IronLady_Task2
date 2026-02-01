@@ -1,0 +1,294 @@
+@charset "UTF-8";
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f7f6e7;
+  margin: 0;
+  padding: 40px;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  background-color: #f7f6e7;
+  display:flex;
+  flex-direction:column;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+label span {
+  color: red;
+}
+
+input, textarea, select {
+  width: 60%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+.phone-number{
+	width: 47%;
+}
+
+.schedule-btn{
+	
+	
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+.phone-box {
+  display: flex;
+}
+
+.phone-box select {
+  width: 80px;
+  margin-right: 10px;
+}
+
+input[type="submit"]{
+  background-color: black;
+  color: white;
+  padding: 14px 40px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+  display: block;
+}
+
+/* Page */
+#leads-page {
+    padding: 30px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* Title */
+#page-title {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Table wrapper */
+#table-wrapper {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Table */
+#leads-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Header */
+.header-row {
+    background-color: #222;
+}
+
+.header-row th {
+    color: #fff;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Rows */
+.data-row {
+    border-bottom: 1px solid #ddd;
+}
+
+.data-row:hover {
+    background-color: #f1f1f1;
+}
+
+/* Cells */
+.cell {
+    padding: 10px;
+    color: #333;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.action-btn {
+	text-decoration: none;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    width: fit-content;
+}
+
+.delete-btn {
+    background-color: red;
+    color: #fff;
+}
+.createSession-btn {
+    background-color: rgb(235, 106, 0);
+    color: #fff;
+}
+
+.markAsCompleted-btn{
+	background-color: rgb(115, 189, 76);
+	color: #fff;
+}
+
+
+
+/* Empty state */
+.empty-row .empty-cell {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+.schedule-btn {
+    background: linear-gradient(135deg, #ff6a00, #ff8c42);
+    color: #fff;
+    border: none;
+    padding: 12px 22px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(255, 106, 0, 0.3);
+}
+
+/* Hover effect */
+.schedule-btn:hover {
+    background: linear-gradient(135deg, #ff8c42, #ff6a00);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(255, 106, 0, 0.4);
+}
+
+/* Click effect */
+.schedule-btn:active {
+    transform: scale(0.96);
+}
+
+/* Disabled state */
+.schedule-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* Page container */
+.completed-container {
+    width: 90%;
+    margin: 40px auto;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Title */
+.page-title {
+    margin-bottom: 20px;
+    color: #222;
+    font-size: 26px;
+}
+
+/* Table */
+.completed-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* Header */
+.table-head th {
+    background: linear-gradient(135deg, #111, #333);
+    color: #fff;
+    padding: 14px;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* Rows */
+.table-row td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #e5e5e5;
+    font-size: 14px;
+    color: #333;
+}
+
+.table-row:hover {
+    background-color: #f9f9f9;
+}
+
+/* Status badge */
+.status {
+    padding: 4px 10px;
+    border-radius: 14px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status.completed {
+    background-color: #d1e7dd;
+    color: #0f5132;
+}
+
+/* No data */
+.no-data {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+/* Back button */
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    background-color: #222;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.back-btn:hover {
+    background-color: #000;
+}
